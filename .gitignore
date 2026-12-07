@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+# generated artifacts
+models/*.joblib
+reports/*.md
+*.db
+
+# real datasets (large) — download separately, see data/README.md
+data/raw/
+data/*.csv
+!data/sample/
